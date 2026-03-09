@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Birthday Coffee Surprise ☕</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ffd6e8,#ffe8c7);
+    font-family: "Comic Sans MS", cursive;
+    overflow:hidden;
+}
+
+#cup{
+    position:absolute;
+    top:35%;
+    left:45%;
+    font-size:80px;
+    transition: transform 2s ease;
+}
+
+.spill{
+    transform: rotate(-60deg);
+}
+
+#coffee{
+    position:absolute;
+    top:50%;
+    left:48%;
+    width:0;
+    height:0;
+    background:#5c3a21;
+    border-radius:50%;
+    transition: all 2s ease;
+}
+
+.expand{
+    width:300px;
+    height:120px;
+    left:38%;
+    top:55%;
+}
+
+#message{
+    position:absolute;
+    top:60%;
+    font-size:40px;
+    color:#5c3a21;
+    opacity:0;
+    transition: opacity 2s ease;
+    text-align:center;
+}
+
+.show{
+    opacity:1;
+}
+</style>
+</head>
+
+<body>
+
+<div id="cup">☕</div>
+<div id="coffee"></div>
+<div id="message">Happy Birthday! 🎂</div>
+
+<script>
+
+setTimeout(()=>{
+    document.getElementById("cup").classList.add("spill");
+},1000);
+
+setTimeout(()=>{
+    document.getElementById("coffee").classList.add("expand");
+},2500);
+
+setTimeout(()=>{
+    document.getElementById("message").classList.add("show");
+},4000);
+
+</script>
+
+</body>
+</html>
